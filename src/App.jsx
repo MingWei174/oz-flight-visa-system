@@ -11,7 +11,8 @@ import {
     Circle,
     AlertCircle,
     DollarSign,
-    Info
+    Info,
+    User
 } from 'lucide-react';
 
 export default function App() {
@@ -80,7 +81,7 @@ export default function App() {
                             <span className="absolute top-0 right-0 h-2 w-2 bg-red-500 rounded-full"></span>
                         </button>
                         <div className="h-8 w-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold">
-                            崴
+                            <User className="h-5 w-5" />
                         </div>
                     </div>
                 </div>
